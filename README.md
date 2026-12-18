@@ -97,8 +97,6 @@ The figure adapts [Alexander Clausen and Malika Khelfallah’s magnetite recordi
 
 William Suan led planning and developed the theory starting Tuesday, December 15. Claude Opus 5.5 and Fable 5.2 wrote nearly all project code, assisted with calculations, and ran experiments. Claude also contributed substantially to video production, repository preparation, and writing.
 
-*A separate acknowledgment of Codex contributions and project history is pending.*
-
 We had no access to experimental equipment. The measured example reuses published recordings.
 
 [Contributions](CONTRIBUTIONS.md) · [Sources and transformations](study/ATTRIBUTION.md) · [Bashir Kazimi and contributors’ starter license](study/STARTER-LICENSE.txt) · [Verification](study/VERIFICATION.md) · [Evidence provenance](study/science/SOURCES.md) · [Paper source](paper/main.tex)
