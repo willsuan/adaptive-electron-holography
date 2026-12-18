@@ -65,9 +65,19 @@ colorlinks=true,citecolor=sea,urlcolor=sea,linkcolor=sea}
 \end{tikzpicture}}
 \begin{document}
 \color{slate}
-{\fontsize{18.7}{21.4}\selectfont\bfseries When to report phase contrast in off-axis electron holography\par}
-{\large William Suan}\hfill{\small\color{sea}\sffamily\bfseries\href{https://github.com/willsuan/adaptive-electron-holography}{GitHub}\enspace $\cdot$\enspace\href{https://youtu.be/7GrlNvtOT88}{Film (2:58)}}\hfill{\small\color{sea}\bfseries Microscopy Hackathon 3 \quad Challenge 3.20}\par
-\vspace{1pt}\hrule height .55pt\vspace{4pt}
+% Shared paper header, aligned to the article text measure.
+\vbox{\offinterlineskip\kern -5.02791bp
+\hbox to \linewidth{\fontsize{18.4}{21}\selectfont\bfseries When to report phase contrast in off-axis electron holography\hfil}
+\kern 6pt
+\hbox to \linewidth{\fontsize{12}{14}\selectfont William Suan\hfill
+{\color{sea}\fontsize{10}{12}\selectfont\bfseries
+{\sffamily\href{https://github.com/willsuan/adaptive-electron-holography}{GitHub}\enspace$\cdot$\enspace
+\href{https://youtu.be/7GrlNvtOT88}{Film (2:58)}}\hfill
+Microscopy Hackathon 3\quad Challenge 3.20}}
+\kern 4pt
+{\color{sea}\hrule height .8pt}}
+\nointerlineskip
+\kern 4.7bp
 \textbf{Abstract.} Our boosted trees forecast when further hologram pairs are unlikely to yield a phase-contrast reading. In 19,200 simulated attempts, we used \textbf{13.46\% fewer frames} than quadratic forecasting and \textbf{2.14\% fewer} than power projection. Of the 62,048 frames saved versus quadratic, 61,784 came from stopping sooner on fields both declined. We issued 14 fewer reports than quadratic and 204 more than projection. Each method exceeded 30 mrad twice. At the generator default, fixed pooling recovered all 600 readings at the same cost while our method declined all 600.
 \section{A reference check on one magnetite recording}
 We subtract mean phase in L from that in R. Centering two peaks one Fourier bin apart adds a ramp $2\pi x/463$ at column $x$ \cite{elfwing}. Across boxes 232 columns apart this shifts contrast by 3.148 rad.\par
