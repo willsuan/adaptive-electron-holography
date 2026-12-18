@@ -41,7 +41,7 @@ Paths in the paper are relative to the project root. When using a source-only co
 
 ## Attribution
 
-William Suan led planning and developed the theory starting Tuesday, December 15. Claude Opus 5.5 and Fable 5.2 wrote nearly all project code, performed calculations, and ran experiments. Claude also contributed substantially to video production, repository preparation, and writing.
+William Suan led planning and developed the theory starting Tuesday, December 15. Claude Opus 5.5 and Fable 5.2 wrote all project code, performed calculations and ran experiments as directed. Claude also contributed substantially to video production, repository preparation, and writing.
 
 No experimental equipment was available. The magnetite example reuses published measurements. The decision benchmark is an offline simulation. Read `CONTRIBUTIONS.md`, `study/ATTRIBUTION.md` and `study/PRIOR-WORK.md` for the complete record and the MIT-licensed challenge starter by Bashir Kazimi and contributors.
 
